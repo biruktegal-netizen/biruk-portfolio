@@ -1,9 +1,21 @@
 BIRUK TAGEL — PERSONAL PORTFOLIO
 
-1. Open this folder in Visual Studio Code.
-2. Open index.html with Live Server (or open it in a browser).
-3. Your portrait is in assets/biruk-profile.jpg.
-4. In index.html, replace biruktegal@gmail.com with your real email address.
-5. Update the About, Skills, and Projects sections as your experience grows.
+Files:
+- index.html
+- style.css
+- script.js (included; mobile navigation and automatic footer year)
+- assets/biruk-profile.jpg (keep your existing portrait)
 
-Files: index.html, style.css, script.js, assets/biruk-profile.jpg
+Updates included:
+- Identifies Biruk as a Computer Science student and trader.
+- Adds Jimma University, Jimma Institute of Technology (JIT), Faculty of Computing and Informatics.
+- Adds a Trading & Risk Management skills card.
+- Adds a GitHub profile link.
+- Keeps the dark portfolio design and existing WageWin Ethiopia project.
+
+To publish:
+1. Replace the existing index.html and style.css in your GitHub repository with these updated files.
+2. Add the included script.js beside index.html, and keep assets/biruk-profile.jpg in its assets folder.
+3. Commit the changes to the main branch. GitHub Pages should publish the update.
+
+Contact email currently shown: biruktegal@gmail.com
